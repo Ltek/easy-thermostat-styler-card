@@ -1,10 +1,18 @@
-# Easy Thermostat Styler Card
+<h1 align="center">Easy Thermostat Styler Card (Ltek)</h1>
 
-A modern thermostat card for Home Assistant that you can restyle and rearrange almost completely: a big current temperature, setpoint pills, a scroll wheel or a drag-handle setpoint bar, button sets you can place on any side, a compact mode, and status chips for linked devices such as ceiling fans.
+<p align="center">
+  <img src="brand/icon.png" alt="Easy Thermostat Styler Card" width="128">
+</p>
 
-https://github.com/Ltek/easy-thermostat-styler-card
+<p align="center">
+  <strong>A thermostat card you can restyle and rearrange almost completely</strong><br>
+  A big current temperature, setpoint pills, a scroll wheel or a drag-handle setpoint bar, button sets you can place on any side, a compact mode, and status chips for linked devices such as ceiling fans.<br>
+  <a href="CHANGELOG.md">Version history</a>
+</p>
 
-[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Ltek&repository=easy-thermostat-styler-card&category=plugin)
+<p align="center">
+  <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=Ltek&repository=easy-thermostat-styler-card&category=plugin"><img src="https://my.home-assistant.io/badges/hacs_repository.svg" alt="Open your Home Assistant instance and open this repository in HACS."></a>
+</p>
 
 ---
 
